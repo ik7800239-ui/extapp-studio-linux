@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Antigem Starter Workbench",
+  "version": "1.0.0",
+  "description": "Standalone Antigem / Gemini prompt studio, notes pad, and AI quick-launcher running as a Chrome Extension App.",
+  "action": {
+    "default_title": "Antigem Starter",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}
