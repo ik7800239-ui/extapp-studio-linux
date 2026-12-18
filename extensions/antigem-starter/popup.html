@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antigem Starter Workbench</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background: #0b1120; color: #e2e8f0; min-width: 420px; min-height: 520px; padding: 14px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; padding-bottom: 8px; }
+    .hdr h1 { font-size: 15px; letter-spacing: 0.8px; color: #38bdf8; }
+    .badge { font-size: 11px; color: #34d399; background: #0f172a; border: 1px solid #1e293b; border-radius: 99px; padding: 2px 8px; }
+    .row { display: flex; gap: 6px; flex-wrap: wrap; }
+    button {
+      background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 7px;
+      padding: 6px 10px; font-size: 12px; cursor: pointer;
+    }
+    button:hover { border-color: #38bdf8; background: #1e3a5f; }
+    button.pri { background: #0284c7; border-color: #38bdf8; color: #fff; font-weight: 600; }
+    textarea {
+      width: 100%; min-height: 220px; flex: 1; background: #111827; color: #f8fafc;
+      border: 1px solid #334155; border-radius: 10px; padding: 10px; font-size: 13px; resize: vertical;
+    }
+    textarea:focus { outline: none; border-color: #38bdf8; }
+    .foot { display: flex; justify-content: space-between; font-size: 11px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="hdr">
+    <h1>⚡ ANTIGEM WORKBENCH</h1>
+    <span class="badge" id="status">READY</span>
+  </div>
+  <div class="row">
+    <button class="pri" id="open-gemini">Open Gemini</button>
+    <button id="open-aistudio">Open AI Studio</button>
+    <button id="tpl-code">Code Fix Template</button>
+    <button id="tpl-summary">Summarize Template</button>
+    <button id="copy-btn">Copy Text</button>
+    <button id="clear-btn">Clear</button>
+  </div>
+  <textarea id="pad" placeholder="Write reusable prompts, AI specs, or notes here (auto-saved cleanly)..."></textarea>
+  <div class="foot">
+    <span id="stats">0 chars · 0 words</span>
+    <span>ExtApp Studio MV3 Extension</span>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
